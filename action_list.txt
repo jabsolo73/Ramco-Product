@@ -1,0 +1,185 @@
+Enter Text
+Password Text
+Click Button
+Select Combo
+Multi Select Combo
+Click Checkbox
+Edit And Enter
+Enter Text Area
+Enter Number
+Clear Text
+Click Link
+Close Dialog
+Close Dialog2
+Click Help
+Enter Date
+Click Toggle
+Click Tab
+Click Radio Button
+List Edit Enter
+List Set Enter
+Enter Grid Page
+Smart Search
+Grid Smart Search1
+Grid Smart Search
+Grid Text
+Grid Text Enter
+Display Block
+Enter Time
+Assert Text
+Assert Label Text
+Assert Link Text
+Assert Button Text
+Assert Object
+Assert Not Object
+Click Theme
+Click Button Icon
+Assert Combo Selection
+Assert Non-editable
+Assert Non-Visible
+Assert Visible
+Click TrailBar
+Click Recent Activities
+Attach Document
+Scroll To Element
+Import File
+Export File
+Click ID With Text
+Click Wizard
+Click Link with Class
+Click OK Button
+Click Show Help
+Click UserMenu Option
+Select Button Combo
+Click Hub DisplayBlock Icon
+Click Hub DisplayBlock Text
+List Edit Select
+Click Tile Bottom Left Link
+Grid Tool Bar
+Grid Search Link
+Grid Search Select
+Grid Smart Single Select
+Grid Search Single Select
+Grid Search Zoom Edit
+Grid Search and Zoom Edit
+Click Tile Bottom Right Link
+Click Tile Header
+Click Tree Grid
+Click Tree Item
+Assert Tile Body
+Assert Tile Bottom Left Data
+Assert Tile Header
+Display Block Link
+Expand Child Tree
+Expand Tree
+Assert Grid Table
+Save Data
+Custom Wait Sec
+Click Data Hyperlink
+Grid Attach Document
+Click Ganttchart Checkbox
+Click Ganttchart Expand
+Grid Zoom Insert Row
+Grid Search Edit Grid
+Assert Grid Status
+Click Tree Checkbox
+Assert PDF
+Checkbox Check
+Checkbox Uncheck
+Click Template Toolbar
+Assert Combo List
+Assert Sort Table Asc
+Assert Sort Table Dsc
+Grid XML Compare
+Assert Checkbox
+Checkbox With Data
+Grid Search Correlate Link
+PDF Validation
+Assert Enumerate Combo List
+Assert UI Grid Asc
+Assert UI Grid Dsc
+Validate Grid Negative Values
+Assert Grid Search Focus
+Assert Display Block Value
+Assert Grid Display Block
+Save Data In Input Docs
+Assert Style
+Assert Excel
+Assert Grid Disable
+Custom Wait Minutes
+Assert Grid Search Value
+Assert Docs
+Assert CSV
+Assert Grid Icon Status
+MultiSort Drag and Drop
+Dynamic Grid Uncheck
+Assert Enumerated Grid Smart Search
+Assert Grid Smart Search
+On Availability
+Assert Grid UI Values
+Click nth Display Block
+Click nth Grid Column
+Assert Downloaded Excel Column
+Click By Xpath
+Assert Page CSS Styling
+Assert Object Inbetween
+Drag and Drop Grid Column
+Document Assertion
+List Set Enter - Saasy
+Wait for Status
+Hover And Click
+Autosave Multi Select Combo
+Multi Select Creatable
+Assert Colour
+SaveData Row Wise
+Assert Icon
+Dynamic Click Using Data
+Nebula Custom Wait Sec
+Round Off
+Enter Text Rapids
+Attach Document Rapids
+Assert Text Rapids
+Save Data Rapids
+Edit json
+Validate Output Files
+Copy Files
+Page Search for An Element
+Json To Json
+Response Binding
+Request Binding
+Parameter Binding
+Enter Text:Wait:Esc
+Assert Data
+Click Action
+Enter Data
+Edit Enter Data
+Assert Radio Button
+Assert Multi Select Combo
+Assert Combo Options
+Grid Search Click
+Drag And Drop
+Create Service Method
+Create Service Method Params
+Create Statements
+Create Process Section
+Service Creation
+Dataitem Creation
+Segment Creation
+Service Method Mapping
+Double Click
+Select Combo Option
+JS Click
+Calendar Navigation:month
+Force Click
+Calendar Navigation:week
+SFTP File Transfer
+Assert Number
+Assert Number Range
+Assert Downloaded Data Value
+Assert Clickable
+Assert Non Clickable
+Check Card Container
+Calendar Navigation:Team View
+Convert XLSX to XLSM
+Save Data In Input Docs Folder
+Scroll By Pixels
